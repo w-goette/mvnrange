@@ -2,7 +2,7 @@
 
 **mvnrange** computes the distribution of the range of a multivariate normal vector: the largest absolute difference between any two of its elements,
 
-$$M_p = \max_{i<j} |X_i - X_j| = X_{(p)} - X_{(1)}, \qquad \mathbf{X} \sim N_p(\boldsymbol{\mu}, \boldsymbol{\Sigma}).$$
+$$M_p = \max_{i<j} \lvert X_i - X_j \rvert = X_{(p)} - X_{(1)}, \qquad \mathbf{X} \sim N_p(\boldsymbol{\mu}, \boldsymbol{\Sigma}).$$
 
 In neuropsychology, this is the *maximum discrepancy* between the highest and lowest scores in a test profile. When all tests share the same mean, standard deviation and intercorrelation, the distribution is a rescaled studentized range, which `stats::ptukey()` handles. **mvnrange** also covers test-specific means, test-specific standard deviations and arbitrary correlation matrices, so a profile can be compared with the distribution for the tests actually given.
 
