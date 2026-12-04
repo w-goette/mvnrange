@@ -1,0 +1,32 @@
+Package: mvnrange
+Type: Package
+Title: Distribution of the Maximum Pairwise Discrepancy for Multivariate Normal Vectors
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "William", "Goette",
+      email = "william.goette@utsouthwestern.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Density, cumulative distribution function, quantile function, random
+    generation, expectation, and variance for the maximum absolute pairwise
+    difference (sample range) M_p = max over i < j of |X_i - X_j| of a p-dimensional
+    multivariate normal distribution N_p(mu, Sigma). Uses closed-form folded
+    normal identities for p = 2, exact Studentized range quadrature (Tippett,
+    1925; Hartley, 1942) for equicorrelated homogeneous margins (including
+    negative correlation), exact bivariate-normal quadrature for p = 3,
+    deterministic Gauss-Hermite quadrature for dominant low-rank (rank 1 to 3)
+    factor structures, and randomized Sobol quasi-Monte Carlo integration
+    (Owen, 1995) for arbitrary covariance structures.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    stats
+Suggests:
+    qrng,
+    spacefillr,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
